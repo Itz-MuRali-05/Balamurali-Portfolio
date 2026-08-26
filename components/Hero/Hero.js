@@ -84,7 +84,7 @@ const Hero = () => {
         <div className="flex flex-col lg:w-3/5 w-full">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-light text-xs sm:text-sm font-mono mb-4 w-fit staggered-reveal">
             <span className="w-2 h-2 rounded-full bg-green animate-pulse"></span>
-            Full Stack Developer &amp; DevOps Engineer
+            Full Stack Developer
           </div>
           <h5
             className={`${styles.intro} font-mono font-medium text-gray-light-2 text-lg sm:text-xl mb-1 staggered-reveal`}

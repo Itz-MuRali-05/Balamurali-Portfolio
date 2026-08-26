@@ -50,7 +50,6 @@ export const MENULINKS = [
 export const TYPED_STRINGS = [
   "A Full Stack Developer",
   "React.js & Node.js Engineer",
-  "DevOps & Cloud-Native Enthusiast",
   "Building scalable & performant apps",
 ];
 
